@@ -1,0 +1,8 @@
+RewriteEngine On
+
+RewriteRule ^api(?:/.*)?$ index.php [QSA,L]
+
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+RewriteRule ^ index.html [L]

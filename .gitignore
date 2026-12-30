@@ -1,0 +1,12 @@
+/backend/vendor/
+/backend/.env
+/backend/public/uploads/**
+!/backend/public/uploads/.htaccess
+!/backend/public/uploads/.gitkeep
+!/backend/public/uploads/gallery/.gitkeep
+!/backend/public/uploads/posts/.gitkeep
+!/backend/public/uploads/avatars/.gitkeep
+/frontend/
+.DS_Store
+Thumbs.db
+*.log
